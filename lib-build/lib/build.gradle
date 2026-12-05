@@ -1,0 +1,6 @@
+plugins {
+    id 'java-library'
+}
+
+group = 'demo'
+version = '1.0'

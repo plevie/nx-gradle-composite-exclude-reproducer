@@ -1,0 +1,16 @@
+{
+  "installation": {
+    "version": "24.0.6",
+    "plugins": {
+      "@nx/gradle": "24.0.6"
+    }
+  },
+  "plugins": [
+    {
+      "plugin": "@nx/gradle",
+      "options": {
+        "gradleExecutableDirectory": "."
+      }
+    }
+  ]
+}
